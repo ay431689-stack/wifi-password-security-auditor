@@ -25,3 +25,8 @@ This tool helps users evaluate the security of Wi-Fi passwords and identify weak
 - CSV/PDF Report Export
 - Batch Password Analysis
 - Password Pattern Detection
+
+Author
+Aditya
+
+Intern ID:- CITS2589
